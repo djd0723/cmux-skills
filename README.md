@@ -19,6 +19,19 @@ npx skills add manaflow-ai/cmux-skills --skill cmux-cli cmux-config --agent clau
 npx skills add manaflow-ai/cmux-skills --list
 ```
 
+### Claude Code plugin
+
+This repo is also a Claude Code plugin marketplace. Inside Claude Code:
+
+```
+/plugin marketplace add manaflow-ai/cmux-skills
+/plugin install cmux@cmux-skills
+```
+
+Skills are then namespaced under the plugin, e.g. `/cmux:cmux-cli`. To test a local checkout, run `claude --plugin-dir /path/to/cmux-skills`.
+
+### Manual
+
 You can also clone the repo and symlink the skills you want into your agent's skills directory, e.g. `~/.claude/skills/` or `.agents/skills/`.
 
 ## Skills
@@ -38,6 +51,9 @@ You can also clone the repo and symlink the skills you want into your agent's sk
 ## Layout
 
 ```
+.claude-plugin/
+  plugin.json          # Claude Code plugin manifest
+  marketplace.json     # Claude Code marketplace listing this repo as the `cmux` plugin
 skills/
   cmux-artifact/SKILL.md
   cmux-browser/SKILL.md

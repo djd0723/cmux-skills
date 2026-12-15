@@ -1,0 +1,18 @@
+{
+  "name": "cmux-skills",
+  "owner": {
+    "name": "Manaflow",
+    "url": "https://github.com/manaflow-ai"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for cmux."
+  },
+  "plugins": [
+    {
+      "name": "cmux",
+      "source": "./",
+      "description": "Skills for cmux: CLI, config, workspaces, browser, artifacts, sidebars, and cmux Cloud.",
+      "category": "development"
+    }
+  ]
+}
