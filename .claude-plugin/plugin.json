@@ -1,0 +1,13 @@
+{
+  "name": "cmux",
+  "version": "0.1.0",
+  "description": "Skills for cmux, the Ghostty-based macOS terminal for AI coding agents: CLI, config, workspaces, browser, artifacts, sidebars, and cmux Cloud.",
+  "author": {
+    "name": "Manaflow",
+    "url": "https://github.com/manaflow-ai"
+  },
+  "homepage": "https://github.com/manaflow-ai/cmux",
+  "repository": "https://github.com/manaflow-ai/cmux-skills",
+  "license": "MIT",
+  "keywords": ["cmux", "terminal", "ghostty", "macos", "skills", "cloud"]
+}

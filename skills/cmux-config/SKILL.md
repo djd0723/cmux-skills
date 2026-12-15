@@ -34,7 +34,9 @@ installed skill directory:
 ```
 
 For brevity below, assume it is on `$PATH` as `cmux-settings` (e.g.
-`export PATH="$HOME/.claude/skills/cmux-config/scripts:$PATH"`).
+`export PATH="$HOME/.claude/skills/cmux-config/scripts:$PATH"`, or
+`"${CLAUDE_PLUGIN_ROOT}/skills/cmux-config/scripts"` when installed as the
+Claude Code `cmux` plugin).
 
 | Command | What it does |
 |---|---|
